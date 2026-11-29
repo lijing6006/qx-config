@@ -114,6 +114,9 @@ host,adstrategy.biz.weibo.com,reject
 host-suffix,api.touch-moblie.com,reject
 
 # ===== 系统电池分析 App 全量抓包追加（2026-11-29，1393 条请求 / 197 个域名筛出） =====
+# 【实验性】该 App 自家广告总控后端（getAd 拉广告 + 竞价胜负回调），整封理论上可一锅端；
+# 若 App 正经功能（设备信息页）异常，删此一条即可回滚
+host-suffix,hzzfcm.com,reject
 # 穿山甲马甲域名（主域名已在上方）
 host-suffix,pangolin-sdk-toutiao1.com,reject
 host-suffix,pangolin-sdk-toutiao-b.com,reject
