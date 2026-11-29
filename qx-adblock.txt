@@ -78,6 +78,11 @@ host-suffix,mobads-logs.baidu.com,reject
 host-suffix,ad.toutiao.com,reject
 host-suffix,ad.xiaomi.com,reject
 
+# 系统电池分析 App 实测追加（2026-11-29 抓包：推啊、ADXVIP、TapTap 广告子域）
+host-suffix,tuia.cn,reject
+host-suffix,adxvip.com,reject
+host-suffix,iem.taptap.cn,reject
+
 # 数据统计与追踪
 host-suffix,umeng.com,reject
 host-suffix,umengcloud.com,reject
