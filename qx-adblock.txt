@@ -96,3 +96,13 @@ host-suffix,adjust.com,reject
 host-suffix,kochava.com,reject
 host-suffix,singular.net,reject
 host-suffix,flurry.com,reject
+
+# 从墨鱼重写里拆出的分流项（reject 为拦截，direct 为防误杀放行）
+host-suffix,optimus-ads.amap.com,direct
+host-suffix,ad.10010.com,reject
+host-suffix,iyes.youku.com,reject
+host-suffix,adlaunch.moji.com,reject
+ip-cidr,180.76.76.200/32,reject
+host,sdkapp.uve.weibo.com,direct
+host,adstrategy.biz.weibo.com,reject
+host-suffix,api.touch-moblie.com,reject
