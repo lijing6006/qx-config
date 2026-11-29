@@ -9,6 +9,13 @@ DOMAIN-SUFFIX,metaaivm.com,国外分流
 
 # Google
 DOMAIN-SUFFIX,google.com,国外分流
+DOMAIN-SUFFIX,google.com.tw,国外分流
+DOMAIN-SUFFIX,google.com.hk,国外分流
+DOMAIN-SUFFIX,google.com.sg,国外分流
+DOMAIN-SUFFIX,google.co.jp,国外分流
+DOMAIN-SUFFIX,google.co.kr,国外分流
+DOMAIN-SUFFIX,google.com.au,国外分流
+DOMAIN-SUFFIX,google.co.uk,国外分流
 DOMAIN-SUFFIX,googleapis.com,国外分流
 DOMAIN-SUFFIX,gstatic.com,国外分流
 DOMAIN-SUFFIX,googleusercontent.com,国外分流
