@@ -62,3 +62,12 @@ DOMAIN-SUFFIX,bytick.com,国外分流
 DOMAIN-SUFFIX,instagram.com,国外分流
 DOMAIN-SUFFIX,cdninstagram.com,国外分流
 DOMAIN-SUFFIX,fbcdn.net,国外分流
+
+# TikTok
+DOMAIN-SUFFIX,tiktok.com,国外分流
+DOMAIN-SUFFIX,tiktokv.com,国外分流
+DOMAIN-SUFFIX,tiktokcdn.com,国外分流
+DOMAIN-SUFFIX,tiktokcdn-us.com,国外分流
+DOMAIN-SUFFIX,musical.ly,国外分流
+DOMAIN-SUFFIX,byteoversea.com,国外分流
+DOMAIN-SUFFIX,ibytedtos.com,国外分流
