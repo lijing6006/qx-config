@@ -1,4 +1,4 @@
-# QX 分流规则（引用资源）：只有 Muse / Google / GitHub / Telegram / X 走「国外分流」，其余直连
+# QX 分流规则（引用资源）：只有 Muse / Google / GitHub / Telegram / X / WhatsApp 等走「国外分流」，其余直连
 # 改规则只改这个文件，QX 会按 update-interval 自动更新，不用重下配置
 
 # Muse / Meta AI（API 在 meta.ai，账号走 facebook.com，沙箱走 metaaivm.com）
@@ -71,3 +71,8 @@ DOMAIN-SUFFIX,tiktokcdn-us.com,国外分流
 DOMAIN-SUFFIX,musical.ly,国外分流
 DOMAIN-SUFFIX,byteoversea.com,国外分流
 DOMAIN-SUFFIX,ibytedtos.com,国外分流
+
+# WhatsApp
+DOMAIN-SUFFIX,whatsapp.com,国外分流
+DOMAIN-SUFFIX,whatsapp.net,国外分流
+DOMAIN-SUFFIX,wa.me,国外分流
