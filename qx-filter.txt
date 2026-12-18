@@ -57,6 +57,15 @@ DOMAIN-SUFFIX,youtube-nocookie.com,国外分流
 # Bybit
 DOMAIN-SUFFIX,bybit.com,国外分流
 DOMAIN-SUFFIX,bytick.com,国外分流
+DOMAIN-SUFFIX,bybit.biz,国外分流
+DOMAIN-SUFFIX,bybit-aws.com,国外分流
+DOMAIN-SUFFIX,byapps.net,国外分流
+DOMAIN-SUFFIX,bycsi.com,国外分流
+DOMAIN-SUFFIX,bybitglobal.com,国外分流
+DOMAIN-SUFFIX,bybit-global.com,国外分流
+DOMAIN-SUFFIX,bybit.cloud,国外分流
+DOMAIN-SUFFIX,bybit.eu,国外分流
+DOMAIN-SUFFIX,bybit.org,国外分流
 
 # Instagram
 DOMAIN-SUFFIX,instagram.com,国外分流
