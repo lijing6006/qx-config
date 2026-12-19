@@ -71,6 +71,7 @@ DOMAIN-SUFFIX,bybit.org,国外分流
 DOMAIN,cpa.jingrouer.top,国外分流
 DOMAIN,cpa3.jingrouer.top,国外分流
 DOMAIN,cpa3-panel.jingrouer.top,国外分流
+DOMAIN,cpa3-usage.jingrouer.top,国外分流
 
 # Instagram
 DOMAIN-SUFFIX,instagram.com,国外分流
