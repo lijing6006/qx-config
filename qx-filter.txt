@@ -88,3 +88,6 @@ DOMAIN-SUFFIX,whatsapp.com,国外分流
 DOMAIN-SUFFIX,whatsapp.net,国外分流
 DOMAIN-SUFFIX,wa.me,国外分流
 DOMAIN-SUFFIX,jingrouer.top,国外分流
+
+# ice 订阅面板
+DOMAIN-SUFFIX,uunn.net,国外分流
