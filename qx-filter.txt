@@ -94,3 +94,19 @@ DOMAIN-SUFFIX,uunn.net,国外分流
 
 # LinuxDO
 DOMAIN-SUFFIX,linux.do,国外分流
+
+# 红果短剧去广告（基础版，来源 hongguo-lite）
+DOMAIN-KEYWORD,pangolin,reject
+DOMAIN-SUFFIX,pglstatp-toutiao.com,reject
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com,reject
+DOMAIN-KEYWORD,-ad-sign.byteimg.com,reject
+DOMAIN,zlink.ugsdk.cn,reject
+DOMAIN-WILDCARD,ads*-normal.zijieapi.com,reject
+DOMAIN-SUFFIX,mon.toutiaocloud.net,reject
+DOMAIN-SUFFIX,mon.toutiaocloud.com,reject
+DOMAIN,i.snssdk.com,reject
+DOMAIN,i-lq.snssdk.com,reject
+DOMAIN,is.snssdk.com,reject
+DOMAIN,is-lq.snssdk.com,reject
+DOMAIN-SUFFIX,applog.fqnovel.com,reject
+DOMAIN-KEYWORD,-misc.fqnovel.com,reject
