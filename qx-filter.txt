@@ -95,6 +95,9 @@ DOMAIN-SUFFIX,uunn.net,国外分流
 # LinuxDO
 DOMAIN-SUFFIX,linux.do,国外分流
 
+# PayPay
+DOMAIN-SUFFIX,paypay.ne.jp,国外分流
+
 # 红果短剧去广告（基础版，来源 hongguo-lite）
 DOMAIN-KEYWORD,pangolin,reject
 DOMAIN-SUFFIX,pglstatp-toutiao.com,reject
