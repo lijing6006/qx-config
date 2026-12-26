@@ -98,6 +98,12 @@ DOMAIN-SUFFIX,linux.do,国外分流
 # PayPay
 DOMAIN-SUFFIX,paypay.ne.jp,国外分流
 
+# GPT / OpenAI
+DOMAIN-SUFFIX,chatgpt.com,国外分流
+DOMAIN-SUFFIX,openai.com,国外分流
+DOMAIN-SUFFIX,oaistatic.com,国外分流
+DOMAIN-SUFFIX,oaiusercontent.com,国外分流
+
 # 红果短剧去广告（基础版，来源 hongguo-lite）
 DOMAIN-KEYWORD,pangolin,reject
 DOMAIN-SUFFIX,pglstatp-toutiao.com,reject
