@@ -104,6 +104,12 @@ DOMAIN-SUFFIX,openai.com,国外分流
 DOMAIN-SUFFIX,oaistatic.com,国外分流
 DOMAIN-SUFFIX,oaiusercontent.com,国外分流
 
+# Binance 币安
+DOMAIN-SUFFIX,binance.com,国外分流
+DOMAIN-SUFFIX,binancezh.com,国外分流
+DOMAIN-SUFFIX,bnbstatic.com,国外分流
+DOMAIN-SUFFIX,binanceapi.com,国外分流
+
 # 红果短剧去广告（基础版，来源 hongguo-lite）
 DOMAIN-KEYWORD,pangolin,reject
 DOMAIN-SUFFIX,pglstatp-toutiao.com,reject
