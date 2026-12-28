@@ -110,6 +110,16 @@ DOMAIN-SUFFIX,binancezh.com,国外分流
 DOMAIN-SUFFIX,bnbstatic.com,国外分流
 DOMAIN-SUFFIX,binanceapi.com,国外分流
 
+# Infini
+DOMAIN-SUFFIX,infini.money,国外分流
+DOMAIN-SUFFIX,infini.fi,国外分流
+
+# Gate
+DOMAIN-SUFFIX,gate.com,国外分流
+DOMAIN-SUFFIX,gate.io,国外分流
+DOMAIN-SUFFIX,gatecdn.com,国外分流
+DOMAIN-SUFFIX,gateimg.com,国外分流
+
 # 红果短剧去广告（基础版，来源 hongguo-lite）
 DOMAIN-KEYWORD,pangolin,reject
 DOMAIN-SUFFIX,pglstatp-toutiao.com,reject
